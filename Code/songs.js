@@ -80,6 +80,7 @@ const songs = [
 {
     Title: "Pehli Baar",
     Artist: "Ajay Gogavale",
+     Artist2:" ",
     Movie: "Dhadak",
     Lyricist: "Amitabh Bhattacharya",
     Composer: "Ajay-Atul",
@@ -92,6 +93,7 @@ const songs = [
 {
     Title: "Haule Haule",
     Artist: "Sukhwinder Singh",
+     Artist2:" ",
     Movie: "Rab Ne Bana Di Jodi",
     Lyricist: "Jaideep Sahni",
     Composer: "Salim-Sulaiman",
