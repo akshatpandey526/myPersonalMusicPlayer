@@ -50,6 +50,12 @@ stopAudioBtnBox.addEventListener("click",()=>{
 })
 
 // from here  the progress bar start
+audio.addEventListener("timeupdate", () => {
+    progressBar.value = (audio.currentTime / audio.duration) * 100;
+});
+progressBar.addEventListener("input", () => {
+    audio.currentTime = (progressBar.value / 100) * audio.duration;
+});
 function updateDuration(){
 function formatTime(time) {
     let min = Math.floor(time / 60);
@@ -60,10 +66,6 @@ function formatTime(time) {
 
   if (!Number.isFinite(audio.duration)) {
         duration.innerText = "-:-";
-        setTimeout(() => {
-  console.log("Runs after 2 seconds");
-  updateDuration()
-}, 2000);
         return;
     }
 

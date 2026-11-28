@@ -11,6 +11,7 @@ const BolDoNAZara="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795804240
 // from C word
 const CharKadam = "https://res.cloudinary.com/dp9n2ybat/video/upload/v1795799832/Chaar_Kadam_owjdgu.mp3";
 const ChaandSifarish = "https://res.cloudinary.com/dp9n2ybat/video/upload/v1795801029/Chand_Sifarish_Full_Song_Fanaa_Aamir_Khan_Kajol_Shaan_Kailash_Kher_Jatin-Lalit_Prasoon_ezgytn.mp3";
+const ChahunMainYa="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795890140/Chahun_Main_Ya_Naa_io4jxi.mp3";
 
 // from D word
 const DekhaHazaro = "https://res.cloudinary.com/dp9n2ybat/video/upload/v1795799812/DEKHA_HAZARO_DAFAA_cquaq0.mp3";
@@ -21,19 +22,25 @@ const DilKehtaHai="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795804231
 // from E word
 const EkPyarKa="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795807272/Ek_Pyar_Ka_Naghma_Ha_nfloyt.mp3"
 
+// from f word
+const FalakTak="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795890147/Falak_Tak_pc7osc.mp3";
+
 // from G word
 const Gujarish="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795801049/Guzarish_Lyrics_-_Ghajini_A._R._Rahman_Javed_Ali_Sonu_Nigam_qaeejc.mp3";
 
 // from H word
 const HarKisiKo="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795805749/Har_Kisi_ko_hnlv93.mp3";
+const HauluHaule="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795890142/Haule_Haule_mxxnd0.mp3";
 const HawaBanke="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795854142/Hawa_Banke_bzjam9.mp3";
 const HumnavaMere="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795807268/Humnava_Mere_h4so7c.mp3";
 
 
 // from I word 
+const IshqaVe="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795890138/ishqa_ve_chhaddeya_vjxkje.mp3";
 const ItnaNaMujhse="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795807979/Itna_Na_Mujhse_Tu_Pyaar_Badha_zhxqq7.mp3";
 
 // from J word
+const JaiyeSajnaa="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795890131/JAIYE_SAJANA_zvngm0.mp3";
 const JiyenKyun="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795854170/Jiyein_Kyun_plnoaq.mp3";
 const JugarafiyaSong = "https://res.cloudinary.com/dp9n2ybat/video/upload/v1795799845/Jugraafiya_bwcsai.mp3";
 
@@ -50,6 +57,7 @@ const MannBharyaa="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795854153
 const MeraPyarTeraPyar="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795805759/Mera_Pyar_Tera_Pyar_t10ir8.mp3";
 const MeraYaar = "https://res.cloudinary.com/dp9n2ybat/video/upload/v1795799313/Mera_Yaar_ri1ems.mp3";
 const MereBina="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795805748/Mere_bina_o7zwrs.mp3";
+const MereMehboob="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795890154/MERE_MEHBOOB_QAYAMAT_HOGI_b529il.mp3";
 const MereRangMein = "https://res.cloudinary.com/dp9n2ybat/video/upload/v1795799829/Mere_Rang_Mein_Rangne_Waali_ygfsey.mp3";
 
 // from O word
@@ -57,6 +65,8 @@ const OMereDilKeChain="https://res.cloudinary.com/dp9n2ybat/video/upload/v179580
 const Orangrej = "https://res.cloudinary.com/dp9n2ybat/video/upload/v1795799841/O_Rangrez_e9khks.mp3";
 
 // from P word
+const PalPalDil="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795890758/Pal_Pal_Dil_Ke_Paas_wb2trk.mp3";
+const PehliBaar="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795890150/Pehli_Baar_dgnab0.mp3";
 const PehliPehliBar="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795801033/Pehli_Pehli_Baar_Mohabbat_Ki_Hai_Lyrics_Alka_Yagnik_Kumar_Sanu_xx9ygz.mp3";
 const PhirBhiTumko="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795854152/Phir_Bhi_Tumko_Chaahunga_p7otv4.mp3";
 const PhirLeAaya="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795854176/Phir_Le_Aya_Dil_vqavmf.mp3";
@@ -81,3 +91,4 @@ const TuPyarHaiKisi="https://res.cloudinary.com/dp9n2ybat/video/upload/v17958058
 // from Y word
 const YeJoHalkaHalka="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795801041/Ye_Jo_Halka_Halka_Suroor_Hai_Song_With_Lyrics_Rahat_Fateh_Ali_Khan_Lyrics_Jukebox_ca39dp.mp3";
 const YehRaateinYehMausam="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795808748/Yeh_Ratein_Yeh_Mausam_reg0lb.mp3";
+const YeTuneKyaKiya="https://res.cloudinary.com/dp9n2ybat/video/upload/v1795890151/Ye_Tune_Kya_Kiya_f9ah7h.mp3";

@@ -1,5 +1,128 @@
 const songs = [
     {
+    Title: "Pal Pal Dil...",
+    Artist: "Kishore Kumar",
+     Artist2:" ",
+    Movie: "Blackmail",
+    Lyricist: "Rajendra Krishan",
+    Composer: "Kalyanji-Anandji",
+    Year: "1973",
+    Genre: "Romantic",
+    Mood: "Deep Love, Nostalgic, Peaceful Romance",
+    src: KishoreKumar,
+    songSrc:PalPalDil 
+},
+{
+    Title: "Ishqa Ve",
+    Artist: "Zeeshan Ali",
+    Artist2: "Yuvraj Tung",
+    Movie: "Single",
+    Lyricist: "Sandeep Aulakh",
+    Composer: "Honey Dhillon",
+    Year: "2025",
+    Genre: "Punjabi Romantic",
+    Mood: "Heartbroken, Emotional Love, Longing",
+    src: ZeeshanAli,
+    songSrc:IshqaVe
+},
+{
+    Title: "Falak Tak",
+    Artist: "Udit Narayan",
+    Artist2: "Mahalakshmi Iyer",
+    Movie: "Tashan",
+    Lyricist: "Kausar Munir",
+    Composer: "Vishal-Shekhar",
+    Year: "2008",
+    Genre: "Romantic",
+    Mood: "Dreamy, Magical Love, Happy Romance",
+    src: UditJi,
+    songSrc: FalakTak
+},
+{
+    Title: "Mere Mehboob ...",
+    Artist: "Kishore Kumar",
+    Artist2:" ",
+    Movie: "Mr. X in Bombay",
+    Lyricist: "Anand Bakshi",
+    Composer: "Laxmikant-Pyarelal",
+    Year: "1964",
+    Genre: "Romantic",
+    Mood: "Sad Love, Separation, Heartbreak",
+    src: KishoreKumar,
+    songSrc: MereMehboob
+},
+{
+    Title: "Ye Tune Kya Kiya",
+    Artist: "Javed Bashir",
+     Artist2:" ",
+    Movie: "Once Upon a Time in Mumbai Dobaara!",
+    Lyricist: "Rajat Arora",
+    Composer: "Pritam",
+    Year: "2013",
+    Genre: "Romantic",
+    Mood: "Intense Love, Passionate, Emotional",
+    src: JavedBashir,
+    songSrc: YeTuneKyaKiya
+},
+{
+    Title: "Chahun Main Ya Naa",
+    Artist: "Arijit Singh",
+    Artist2: "Palak Muchhal",
+    Movie: "Aashiqui 2",
+    Lyricist: "Irshad Kamil",
+    Composer: "Jeet Gannguli",
+    Year: "2013",
+    Genre: "Romantic",
+    Mood: "Deep Love, Emotional, Heartfelt Romance",
+    src: Arijitsingh,
+    songSrc: ChahunMainYa
+},
+{
+    Title: "Pehli Baar",
+    Artist: "Ajay Gogavale",
+    Movie: "Dhadak",
+    Lyricist: "Amitabh Bhattacharya",
+    Composer: "Ajay-Atul",
+    Year: "2018",
+    Genre: "Romantic",
+    Mood: "First Love, Excitement, Sweet Romance",
+    src: AjayGogavale,
+    songSrc:PehliBaar 
+},
+{
+    Title: "Haule Haule",
+    Artist: "Sukhwinder Singh",
+    Movie: "Rab Ne Bana Di Jodi",
+    Lyricist: "Jaideep Sahni",
+    Composer: "Salim-Sulaiman",
+    Year: "2008",
+    Genre: "Romantic",
+    Mood: "Gentle Love, Happiness, Peaceful Romance",
+    src: SukhwinderPaji,
+    songSrc: HauluHaule
+},
+{
+    Title: "Jaiye Sajana",
+    Artist: "Jasmine Sandlas",
+    Artist2: "Satinder Sartaaj",
+    Artist3: "Shashwat Sachdev",
+    Movie: "Dhurandhar The Revenge",
+    Lyricist: "Satinder Sartaaj, Jasmine Sandlas",
+    Composer: "Shashwat Sachdev",
+    Year: "2026",
+    Genre: "Punjabi Romantic",
+    Mood: "Heartbreak, Emotional, Separation",
+    src: JasmineSandlas,
+    songSrc:JaiyeSajnaa
+},
+
+
+
+
+
+
+,
+    {
         Title: "Mera Yaar",
         Artist: "Javed Bashir",
         Artist2: " ",
@@ -217,7 +340,7 @@ const songs = [
         Year: "1972",
         Genre: "Romantic, Classic, Melody",
         Mood: "Peaceful Love, Nostalgia, Happiness",
-        src: "https://res.cloudinary.com/dp9n2ybat/image/upload/f_auto,q_auto/v1795529363/kishore_io3s3f.jpg",
+        src: KishoreKumar,
         songSrc: OMereDilKeChain
     },
     {
@@ -427,7 +550,7 @@ const songs = [
         Year: "2014",
         Genre: "Romantic, Love",
         Mood: "Passionate Love, Emotional",
-        src: "https://res.cloudinary.com/dp9n2ybat/image/upload/f_auto,q_auto/v1795529368/arijitsingh_hhtv4h.webp",
+        src: Arijitsingh,
         songSrc: TuHiHai
     },
     {
