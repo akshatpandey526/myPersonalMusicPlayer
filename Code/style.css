@@ -161,3 +161,21 @@ background-color: black;
     justify-content: space-around;
 justify-items: center;
 }
+
+.adjust button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    padding: 2px 6px;
+    transition: transform 0.15s ease;
+}
+#playBtn {
+    font-size: 26px;
+}
+.adjust button:hover {
+    transform: scale(1.15);
+}
+.adjust button:active {
+    transform: scale(0.92);
+}

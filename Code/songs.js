@@ -115,13 +115,6 @@ const songs = [
     src: JasmineSandlas,
     songSrc:JaiyeSajnaa
 },
-
-
-
-
-
-
-,
     {
         Title: "Mera Yaar",
         Artist: "Javed Bashir",

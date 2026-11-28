@@ -73,9 +73,9 @@
     height: 235px;
 }
 }
-@media (max-width: 480px) {
+@media (max-width: 600px) {
     main {
-        height: calc(100vh - 120px);
+        height: calc(100vh - 130px);
     }
    
     .logo {
@@ -122,30 +122,87 @@
         top: 15px;
         left: 10px;
     }
-    .bottom {
-        min-height: 60px;
-        padding: 4px 6px;
-    }
+
+    /* Small Screen: Hide left title and right pic as requested */
     .font {
-        font-size: 12px;
-        max-width: 80px;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        white-space: nowrap;
+        display: none !important;
     }
-    .adjust button {
-        font-size: 14px;
-        padding: 2px 4px;
+    .lastimg {
+        display: none !important;
     }
+
+    /* Responsive Bottom Player Bar */
+    .bottom.adjust {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        min-height: 80px;
+        padding: 6px 12px 10px 12px;
+        gap: 4px;
+    }
+    .bottom > div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+    .bottom .adjust {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        margin-bottom: 2px;
+    }
+
+    /* Large, thumb-friendly buttons for mobile */
+    .bottom button {
+        font-size: 28px;
+        padding: 4px 10px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        outline: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.15s ease;
+    }
+    .bottom button#playBtn {
+        font-size: 38px;
+        padding: 4px 14px;
+    }
+    .bottom button:active {
+        transform: scale(0.88);
+    }
+
+    /* Centered Volume controls */
+    .widthMy {
+        width: 220px;
+        max-width: 75vw;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+    .widthMy #sign {
+        font-size: 20px;
+    }
+    .widthMy #volumeSlider {
+        flex: 1;
+        accent-color: #aff5af;
+        cursor: pointer;
+    }
+
     #audio {
         width: 55px;
     }
-    .lastimg img {
-        height: 40px;
-    }.popup img{
-    width: 215px;
-    height: 215px;
-}
+    .popup img{
+        width: 215px;
+        height: 215px;
+    }
 }
 @media (max-height: 500px) {
     main {
