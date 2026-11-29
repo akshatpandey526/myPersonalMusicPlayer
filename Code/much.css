@@ -127,6 +127,8 @@ border-top: 0;
         height: 76vh;
         padding-bottom: 9px;
     }
+    
+    #stopAudioBtnBox{display: block;}
     .popup img {
         width: 160px;
         height: 160px;
@@ -154,9 +156,11 @@ border-top: 0;
     .popup {
         width: 96vw;
         left: 2vw;
-        top: 8vh;
-        height: 70vh;
+        top: 9vh;
+        height: 72vh;
+        padding-bottom: 15px;
     }
+    #stopAudioBtnBox{display: none;}
     .popup img {
         width: 130px;
         height: 130px;
