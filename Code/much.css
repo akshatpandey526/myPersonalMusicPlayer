@@ -114,6 +114,9 @@ border-top: 0;
     accent-color:#aff5af;
 }
 
+/* =========================================================
+   RESPONSIVE (Colors, Borders & Shadows remain 100% same)
+   ========================================================= */
 
 /* Tablets & Mobiles (<= 768px) */
 @media (max-width: 768px) {
@@ -152,14 +155,11 @@ border-top: 0;
         width: 96vw;
         left: 2vw;
         top: 8vh;
-        height: 74vh;
+        height: 70vh;
     }
     .popup img {
         width: 130px;
         height: 130px;
-    }
-    #stopAudioBtnBox{
-        display: none;
     }
     .und {
         font-size: 26px;
